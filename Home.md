@@ -1,1 +1,1 @@
-Welcome to the simply. + .wiki!
+simply. + .wiki
